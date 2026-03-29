@@ -1,13 +1,22 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
+import NameInputChild from './components/NameInputChild'
+import NameGreetingChild from './components/NameGreetingChild'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [name, setName] = useState('')
 
-  return (<div>hello</div>)
+  return (
+    <main className="app-shell">
+      <h1>Parent Component</h1>
+      <p className="subtitle">Data from Child 1 to Child 2 through Parent</p>
+
+      <section className="children-grid">
+        <NameInputChild name={name} onNameChange={setName} />
+        <NameGreetingChild name={name} />
+      </section>
+    </main>
+  )
 }
 
 export default App
