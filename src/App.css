@@ -57,3 +57,17 @@ h1 {
   outline: 3px solid rgba(60, 121, 163, 0.38);
   outline-offset: 2px;
 }
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
